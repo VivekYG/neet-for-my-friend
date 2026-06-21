@@ -1,0 +1,605 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Asmita's Freedom Journey 🎉</title>
+
+<script src="https://cdn.tailwindcss.com"></script>
+
+<style>
+
+body{
+overflow-x:hidden;
+scroll-behavior:smooth;
+background:linear-gradient(135deg,#f5d9ff,#ffe7f3,#fff1c9);
+}
+
+.section{
+min-height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+padding:40px;
+position:relative;
+}
+
+.glass{
+background:rgba(255,255,255,.35);
+backdrop-filter:blur(12px);
+border-radius:30px;
+box-shadow:0 10px 30px rgba(0,0,0,.1);
+}
+
+.card{
+transition:.5s;
+}
+
+.card:hover{
+transform:translateY(-10px) scale(1.05);
+}
+
+.float{
+animation:float 4s ease-in-out infinite;
+}
+
+@keyframes float{
+0%,100%{transform:translateY(0);}
+50%{transform:translateY(-12px);}
+}
+
+.confetti{
+position:fixed;
+font-size:25px;
+animation:fall linear infinite;
+z-index:-1;
+}
+
+@keyframes fall{
+0%{
+transform:translateY(-100px) rotate(0);
+}
+100%{
+transform:translateY(120vh) rotate(360deg);
+}
+}
+
+.fadeUp{
+opacity:0;
+transform:translateY(30px);
+transition:1s;
+}
+
+.fadeUp.show{
+opacity:1;
+transform:translateY(0);
+}
+
+</style>
+
+</head>
+
+<body>
+
+<!-- Floating Confetti -->
+<div class="confetti left-[5%]" style="animation-duration:8s">🎉</div>
+<div class="confetti left-[15%]" style="animation-duration:10s">💖</div>
+<div class="confetti left-[30%]" style="animation-duration:7s">✨</div>
+<div class="confetti left-[45%]" style="animation-duration:12s">🎈</div>
+<div class="confetti left-[60%]" style="animation-duration:9s">🥳</div>
+<div class="confetti left-[75%]" style="animation-duration:8s">🌸</div>
+<div class="confetti left-[90%]" style="animation-duration:11s">🎊</div>
+
+<!-- Navbar -->
+
+<nav class="fixed top-0 w-full bg-white/50 backdrop-blur-lg z-50 shadow-sm">
+
+<div class="max-w-7xl mx-auto flex justify-between items-center px-8 py-4">
+
+<h1 class="font-bold text-purple-700">
+🎉 Asmita's Freedom Journey
+</h1>
+
+<div class="space-x-6 text-sm font-medium hidden md:block">
+
+<a href="#hero">Home</a>
+<a href="#timerSec">Timer</a>
+<a href="#activities">Fun</a>
+<a href="#message">Message</a>
+<a href="#celebrate">Celebrate</a>
+
+</div>
+
+</div>
+
+</nav>
+
+
+<!-- Hero -->
+
+<section id="hero" class="section">
+
+<div class="glass max-w-4xl text-center p-10 fadeUp">
+
+<div class="text-6xl float">🎓✨</div>
+
+<h1 class="text-5xl md:text-7xl font-extrabold mt-4 bg-gradient-to-r from-purple-600 via-pink-500 to-yellow-500 text-transparent bg-clip-text">
+
+Mission NEET:
+Accomplished! 🥳
+
+</h1>
+
+<p class="mt-6 text-xl text-gray-700">
+Congratulations Asmita, you survived the grind!
+</p>
+
+<button onclick="scrollToSection('timerSec')"
+class="mt-8 bg-pink-500 text-white px-8 py-4 rounded-full hover:scale-110 duration-300">
+
+Start Freedom Journey 🚀
+
+</button>
+
+</div>
+
+</section>
+
+
+<!-- Timer -->
+
+<section id="timerSec" class="section">
+
+<div class="glass text-center p-10 fadeUp">
+
+<h2 class="text-4xl font-bold text-purple-700">
+
+⏳ Time Spent in Pure Freedom
+
+</h2>
+
+<div id="timer"
+class="text-4xl md:text-6xl mt-8 font-bold text-pink-600">
+
+Loading...
+
+</div>
+
+<p class="mt-5 text-gray-600">
+Counting every second of well-deserved freedom 💖
+</p>
+
+</div>
+
+</section>
+
+
+
+<!-- Activities -->
+
+<section id="activities" class="section">
+
+<div class="max-w-6xl">
+
+<h2 class="text-5xl font-bold text-center text-purple-700 mb-12 fadeUp">
+
+✨ What Happens Next?
+
+</h2>
+
+<div class="grid md:grid-cols-3 gap-8">
+
+<div class="card glass p-8 text-center">
+<div class="text-5xl">😴</div>
+<h3 class="font-bold mt-4 text-xl">
+Sleeping for 15 hours
+</h3>
+</div>
+
+<div class="card glass p-8 text-center">
+<div class="text-5xl">📺</div>
+<h3 class="font-bold mt-4 text-xl">
+Binge-watching everything
+</h3>
+</div>
+
+<div class="card glass p-8 text-center">
+<div class="text-5xl">🍦</div>
+<h3 class="font-bold mt-4 text-xl">
+Unlimited momos
+</h3>
+</div>
+
+<div class="card glass p-8 text-center">
+<div class="text-5xl">🎮</div>
+<h3 class="font-bold mt-4 text-xl">
+Gaming without guilt
+</h3>
+</div>
+
+<div class="card glass p-8 text-center">
+<div class="text-5xl">🍕</div>
+<h3 class="font-bold mt-4 text-xl">
+Unlimited food mode
+</h3>
+</div>
+
+<div class="card glass p-8 text-center">
+<div class="text-5xl">🌈</div>
+<h3 class="font-bold mt-4 text-xl">
+Actually touching grass
+</h3>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- Message -->
+
+<section id="message" class="section">
+
+<div class="glass max-w-3xl p-10 text-center fadeUp">
+
+<h2 class="text-5xl font-bold text-purple-700">
+
+💌 A Little Note
+
+</h2>
+
+<p class="mt-8 text-lg leading-8 text-gray-700">
+
+Dear Asmita,<br><br>
+
+After months of books, stress, revisions, exams and sacrificing your comfort...
+
+you finally made it through. You kept going on the days when you were tired and exhausted.
+
+Today isn't the end; it's the beginning of your freedom era ✨
+
+Be proud of yourself and Baigan is with you.
+
+You earned this ❤️
+
+</p>
+
+</div>
+
+</section>
+```html
+<!-- Punch Baigan Game -->
+
+<section id="baiganGame" class="section">
+
+<div class="glass text-center p-10 max-w-2xl mx-auto fadeUp">
+
+<h2 class="text-5xl font-bold text-purple-700">
+🥊 Punch The Baigan
+</h2>
+
+<p class="mt-4 text-gray-600">
+Remove all the leftover NEET stress 😤
+</p>
+
+<div class="w-full h-8 bg-gray-200 rounded-full mt-8 overflow-hidden">
+
+<div id="meter"
+class="h-full bg-gradient-to-r from-pink-500 to-purple-600 rounded-full transition-all duration-300"
+style="width:0%">
+</div>
+
+</div>
+
+<p id="meterText"
+class="mt-3 font-bold text-lg">
+Stress Removal: 0%
+</p>
+
+<div id="baigan"
+onclick="punchBaigan()"
+class="text-9xl cursor-pointer mt-10 select-none transition-all duration-200">
+
+🍆
+
+</div>
+
+<p class="mt-4 text-sm text-gray-500">
+Tap repeatedly 👆
+</p>
+
+<div id="successMsg"
+class="hidden mt-6 text-2xl font-bold text-pink-600">
+
+🎉 Stress Destroyed! Freedom Level: MAXIMUM 🥳
+
+</div>
+
+</div>
+
+</section>
+
+<script>
+
+function scrollToSection(id){
+document.getElementById(id)
+.scrollIntoView({behavior:"smooth"});
+}
+
+
+// Freedom timer
+
+let start=new Date();
+
+start.setHours(17);
+start.setMinutes(20);
+start.setSeconds(0);
+
+function update(){
+
+let now=new Date();
+
+let diff=now-start;
+
+if(diff<0) diff=0;
+
+let d=Math.floor(diff/(1000*60*60*24));
+let h=Math.floor((diff%(1000*60*60*24))/(1000*60*60));
+let m=Math.floor((diff%(1000*60*60))/(1000*60));
+let s=Math.floor((diff%(1000*60))/1000);
+
+document.getElementById("timer").innerHTML=
+`${d}d ${h}h ${m}m ${s}s`;
+
+}
+
+setInterval(update,1000);
+
+update();
+
+
+// Reveal animation
+
+const observer=new IntersectionObserver((entries)=>{
+
+entries.forEach(entry=>{
+
+if(entry.isIntersecting){
+entry.target.classList.add("show");
+}
+
+});
+
+});
+
+document.querySelectorAll(".fadeUp").forEach(el=>{
+observer.observe(el);
+});
+
+
+
+// Confetti
+
+function blast(){
+
+for(let i=0;i<30;i++){
+
+let emoji=document.createElement("div");
+
+emoji.innerHTML="🎉";
+
+emoji.style.position="fixed";
+emoji.style.left=Math.random()*100+"vw";
+emoji.style.top="-50px";
+emoji.style.fontSize="30px";
+
+emoji.animate(
+[
+{transform:"translateY(0px) rotate(0deg)"},
+{transform:"translateY(100vh) rotate(600deg)"}
+],
+{
+duration:3000,
+iterations:1
+}
+);
+
+document.body.appendChild(emoji);
+
+setTimeout(()=>{
+emoji.remove()
+},3000)
+
+}
+
+}
+
+
+
+// Punch Baigan Game
+
+let stress=0;
+
+function punchBaigan(){
+
+stress+=10;
+
+if(stress>100){
+stress=100;
+}
+
+document.getElementById("meter").style.width=
+stress+"%";
+
+document.getElementById("meterText").innerText=
+"Stress Removal: "+stress+"%";
+
+let baigan=
+document.getElementById("baigan");
+
+baigan.style.transform=
+"scale(.8) rotate(-15deg)";
+
+setTimeout(()=>{
+
+baigan.style.transform=
+"scale(1.1) rotate(15deg)";
+
+},100);
+
+setTimeout(()=>{
+
+baigan.style.transform=
+"scale(1)";
+
+},200);
+
+
+if(stress===100){
+
+document.getElementById(
+"successMsg"
+).classList.remove("hidden");
+
+blast();
+
+}
+
+}
+
+</script>
+```
+
+
+<!-- Celebrate -->
+
+<section id="celebrate" class="section">
+
+<div class="glass text-center p-10 fadeUp">
+
+<div class="text-7xl float">
+🎉🎊🥳
+</div>
+
+<h1 class="text-6xl font-extrabold mt-6 bg-gradient-to-r from-pink-500 to-purple-700 text-transparent bg-clip-text">
+
+FREEDOM UNLOCKED
+
+</h1>
+
+<p class="mt-6 text-xl">
+
+Happy Post-NEET Life Asmita 💖
+
+</p>
+
+<button onclick="blast()"
+class="mt-8 bg-purple-600 text-white px-8 py-4 rounded-full hover:scale-110 duration-300">
+
+Celebrate Again 🎉
+
+</button>
+
+</div>
+
+</section>
+
+<script>
+
+function scrollToSection(id){
+document.getElementById(id)
+.scrollIntoView({behavior:"smooth"});
+}
+
+
+// freedom timer
+
+let start=new Date();
+
+start.setHours(17);
+start.setMinutes(20);
+start.setSeconds(0);
+
+function update(){
+
+let now=new Date();
+
+let diff=now-start;
+
+if(diff<0) diff=0;
+
+let d=Math.floor(diff/(1000*60*60*24));
+let h=Math.floor((diff%(1000*60*60*24))/(1000*60*60));
+let m=Math.floor((diff%(1000*60*60))/(1000*60));
+let s=Math.floor((diff%(1000*60))/1000);
+
+document.getElementById("timer").innerHTML=
+`${d}d ${h}h ${m}m ${s}s`;
+
+}
+
+setInterval(update,1000);
+
+update();
+
+
+// reveal animation
+
+const observer=new IntersectionObserver((entries)=>{
+
+entries.forEach(entry=>{
+
+if(entry.isIntersecting){
+entry.target.classList.add("show");
+}
+
+});
+
+});
+
+document.querySelectorAll(".fadeUp").forEach(el=>{
+observer.observe(el)
+});
+
+function blast(){
+
+for(let i=0;i<30;i++){
+
+let emoji=document.createElement("div");
+
+emoji.innerHTML="🎉";
+
+emoji.style.position="fixed";
+emoji.style.left=Math.random()*100+"vw";
+emoji.style.top="-50px";
+emoji.style.fontSize="30px";
+
+emoji.animate(
+[
+{transform:"translateY(0px) rotate(0deg)"},
+{transform:"translateY(100vh) rotate(600deg)"}
+],
+{
+duration:3000,
+iterations:1
+}
+);
+
+document.body.appendChild(emoji);
+
+setTimeout(()=>{
+emoji.remove()
+},3000)
+
+}
+
+}
+
+</script>
+
+</body>
+</html>
+```
